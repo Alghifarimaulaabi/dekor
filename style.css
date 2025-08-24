@@ -1,0 +1,158 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+html {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body::-webkit-scrollbar {
+    display: none;
+}
+
+.main-content::-webkit-scrollbar {
+    display: none;
+}
+
+.main-content h1 {
+    margin-top: 50px;
+}
+
+
+.container {
+    display: flex;
+}
+
+.sidebar {
+    display: flex;
+    flex-direction: column;
+    width: 200px;
+    height: 100vh;
+    background-color: #333;
+    border-right: 2px solid #000;
+}
+
+.sidebar h1 {
+    text-align: center;
+    color: aqua;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+
+
+ul li {
+    margin-top: 20px;
+    padding: 15px;
+    text-align: center;
+    list-style-type: none;
+}
+
+ul li:hover {
+    background-color: black;
+    transition: all ease-in-out 0.5s;
+    border-radius: 20px;
+}
+
+.active {
+    background-color: #000;
+    color: #f4f4f4;
+    border-radius: 20px;
+}
+
+.main-content {
+    flex: 1;
+    overflow-y: scroll;
+    height: 100vh;
+    border-right: 2px solid #000;
+}
+
+
+.navbar {
+    position: fixed;
+    width: 100%;
+    background-color: #333;
+    padding: 10px;
+    font-size: 25px;
+    display: flex;
+}
+
+.i-home {
+    margin-left: 10px;
+}
+
+.search {
+    margin-left: 150px;
+    text-align: center;
+    border-radius: 15px;
+    width: 500px;
+}
+
+.i-search {
+    margin-left: 20px;
+}
+
+.container-decor {
+    margin-top: 10px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.foto-decor img{
+    width: 200px;
+    margin: 20px;
+    border-radius: 15px;
+    box-shadow: 4px 5px 10px rgba(0, 0, 0, 0.5);
+}
+
+.sub-dekor {
+    display: block;
+    width: 100%;
+}
+
+.vid video {
+    width: 99%;
+    border-radius: 20px;
+    height: 100%;
+}
+
+    /* Responsive untuk HP */
+    @media (max-width: 768px) {
+      .container {
+        flex-direction: column; /* jadi kolom */
+      }
+
+      .main-content h1 {
+        margin-top: 150px;
+      }
+
+      .sidebar {
+        position: fixed;
+        height: 100px;
+        width: 100%;   /* full width, jadi navbar di atas */
+        display: flex; /* menu jadi horizontal */
+        justify-content: center;
+        text-align: center;
+      }
+
+      .navbar {
+        top: 100px;
+      }
+
+      .search {
+        margin: 0;
+      }
+
+      .sidebar a {
+        display: inline-block; /* sejajar */
+        padding: 10px 15px;
+      }
+    }
+
+
